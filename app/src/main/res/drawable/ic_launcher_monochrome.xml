@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ monochrome themed icon matching the new Tempo chronometer-arc + T emblem. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open ~255 degree precision arc centered inside the 66dp safe zone -->
+    <path
+        android:pathData="M54,30 A24,24 0 1,1 32.3,64.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.2" />
+    <!-- Subtle top/bottom/side calibration ticks -->
+    <path
+        android:pathData="M54,23.5 L54,26.5 M81.5,54 L84.5,54 M54,81.5 L54,84.5 M23.5,54 L26.5,54"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <!-- Architectural geometric T monogram (crossbar + stem) -->
+    <path
+        android:pathData="M43.5,44.5 L64.5,44.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.5" />
+    <path
+        android:pathData="M54,51.5 L54,66"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.5" />
+</vector>

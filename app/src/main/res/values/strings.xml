@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tempo</string>
+    <string name="rest_channel_name">Rest timer</string>
+    <string name="rest_channel_desc">Quiet ongoing countdown while you rest between sets</string>
+    <string name="alarm_channel_name">Rest complete</string>
+    <string name="alarm_channel_desc">Alerts you the moment your rest is over</string>
+</resources>

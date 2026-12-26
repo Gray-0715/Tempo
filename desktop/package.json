@@ -1,0 +1,56 @@
+{
+  "name": "tempo-desktop",
+  "productName": "Tempo",
+  "version": "1.0.0",
+  "description": "Tempo — workout & rest timer for desktop",
+  "main": "main.js",
+  "author": "Azhan",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "electron .",
+    "pack": "electron-builder --win --dir",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "com.azhan.tempo.desktop",
+    "productName": "Tempo",
+    "directories": {
+      "output": "dist",
+      "buildResources": "packaging"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "packaging/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "include": "packaging/installer.nsh",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Tempo",
+      "artifactName": "Tempo-Setup-${version}.exe",
+      "installerIcon": "packaging/icon.ico",
+      "uninstallerIcon": "packaging/icon.ico",
+      "installerHeaderIcon": "packaging/icon.ico",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
